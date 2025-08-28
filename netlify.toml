@@ -1,0 +1,20 @@
+[build]
+  command = "pnpm build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "18"
+  PNPM_VERSION = "8"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[functions]
+  node_bundler = "esbuild"
+
+# Environment variables needed:
+# GOOGLE_AI_API_KEY = "AIzaSyAmluArj0mfe_SzdbUR7A_wzJC0y-oxBjw"
+# DATABASE_URL = "your_neon_database_url"
+# NEXT_PUBLIC_APP_URL = "https://your-site.netlify.app"
